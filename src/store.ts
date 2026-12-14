@@ -104,7 +104,7 @@ export const useStore = create<HabitStore>()(
       accentColor: '#39d353',
       theme: 'dark',
       userName: '',
-      isPro: false,
+      isPro: true,
       licenseKey: null,
       lastBackedUp: null,
       hasSeenOnboarding: false,
